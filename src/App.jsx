@@ -13,7 +13,7 @@ import flutterIcon from "./assets/icons/flutter.svg";
 import dartIcon from "./assets/icons/dart.svg";
 import firebaseIcon from "./assets/icons/firebase.svg";
 import mobileIcon from "./assets/icons/mobile.svg";
-import figmaIcon from "./assets/icons/Figma.svg";
+import figmaIcon from "./assets/icons/figma.svg";
 import reactIcon from "./assets/icons/react.svg";
 import vscIcon from "./assets/icons/vsc.svg";
 
@@ -74,6 +74,18 @@ const CERTIFICATIONS = [
     tags: ["Python", "OOP", "Data Structures", "Algorithms"],
     url: "https://freecodecamp.org/certification/diegovalentini/python-v9",
   },
+   {
+    id: "freecodecamp-Relational-Database",
+    title: "Relational Database V8 Certification",
+    issuer: "freeCodeCamp",
+    date: { es: "Diciembre 2026", en: "December 2026" },
+    description: {
+      es: "Certificación de aproximadamente 300 horas enfocada en bases de datos relacionales, SQL, modelado de datos y optimización de consultas.",
+      en: "Certification covering approximately 300 hours of training in relational databases, SQL, data modeling and query optimization.",
+    },
+    tags: ["Relational Databases", "SQL", "Data Modeling", "Query Optimization"],
+    url: "https://www.freecodecamp.org/certification/diegovalentini/relational-database-v8",
+  },
 ];
 
 const TECH_META = {
@@ -107,7 +119,7 @@ const TEXTS = {
       sobreMiP1:
         "Soy un desarrollador apasionado por la tecnología, con un enfoque constante en aprender, mejorar y crear soluciones digitales eficientes. Me motiva transformar ideas en productos funcionales y aportar valor real mediante el uso de conocimientos prácticos en desarrollo de software.",
       sobreMiP2:
-        "Aunque no cuento con estudios formales en desarrollo, llevo más de dos años aprendiendo de forma autodidacta, creando sitios web y desarrollando aplicaciones. A lo largo de este camino siempre he sido capaz de resolver los problemas que se presentan, y considero que mi mayor fortaleza es precisamente esa: la capacidad de encontrar soluciones y enfrentar cualquier desafío técnico con determinación.",
+        "Aunque no cuento con estudios formales en desarrollo, llevo más de tres años aprendiendo de forma autodidacta, creando sitios web y desarrollando aplicaciones. A lo largo de este camino siempre he sido capaz de resolver los problemas que se presentan, y considero que mi mayor fortaleza es precisamente esa: la capacidad de encontrar soluciones y enfrentar cualquier desafío técnico con determinación.",
       portfolioTitle: "Proyectos",
       certificationsTitle: "Certificaciones",
       certificateButton: "VER CERTIFICADO",
@@ -120,7 +132,7 @@ const TEXTS = {
         "Profundizar en React para front-end.",
         "Buenas prácticas con Firebase (auth, reglas, Firestore).",
         "Mejorar diseño de interfaces y UX.",
-        "De a poco, Python.",
+        "Todo lo relacionado con backend, API REST y bases de datos.",
       ],
       skillsP:
         "Tecnologías que manejo: Flutter, Dart, React, Firebase, HTML, CSS, JavaScript, etc.",
@@ -157,7 +169,7 @@ const TEXTS = {
         "Deepening my knowledge of React for front-end development.",
         "Best practices with Firebase (auth, rules, Firestore).",
         "Improving interface design and UX.",
-        "Learning Python step by step.",
+        "All about backend, REST API and databases.",
       ],
       skillsP:
         "Technologies I work with: Flutter, Dart, React, Firebase, HTML, CSS, JavaScript, etc.",
